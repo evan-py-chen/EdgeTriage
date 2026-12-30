@@ -1,0 +1,7 @@
+[
+ {"problem": "What is the value of $7 \\times 8 - 6$?", "answer": "50"},
+ {"problem": "How many positive divisors does $360$ have?", "answer": "24"},
+ {"problem": "Find the remainder when $2^{100} + 3^{100}$ is divided by $7$.", "answer": "6"},
+ {"problem": "How many ordered pairs of positive integers $(a, b)$ satisfy $a + b = 30$ and $\\gcd(a, b) = 3$?", "answer": "4"},
+ {"problem": "How many pairs of integers $(x, y)$ satisfy $x^2 + xy + y^2 \\le 400$?", "answer": "1459"}
+]
